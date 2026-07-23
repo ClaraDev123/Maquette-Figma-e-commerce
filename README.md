@@ -1,2 +1,5 @@
-# Maquette-Figma-e-commerce
-Maquette-Figma-e-commerce
+Outil utilisé :
+- Figma
+
+Contenu :
+5 wireframes et 2 prototypes
